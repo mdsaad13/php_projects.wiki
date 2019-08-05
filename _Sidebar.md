@@ -1,0 +1,1 @@
+You can find QR code library - [Click here](https://github.com/mdsaad13/php_projects/tree/master/QrLib)
