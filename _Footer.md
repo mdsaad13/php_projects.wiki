@@ -1,0 +1,1 @@
+To find the functions of CRUD operations [Click Here](https://github.com/mdsaad13/php_projects/blob/master/action.php)
